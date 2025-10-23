@@ -55,8 +55,8 @@ print("-------------------------------------------\n"
 # Print: "Welcome, <name>!"
 #
 # Write your code below:
-name=input("what is your name?").strip()
-print(name)
+# name=input("what is your name?").strip()
+# print(name)
 
 # Step 2:
 # -------------------------------------------
@@ -66,8 +66,8 @@ print(name)
 # Print: "You are <age> years old — great to have you here!"
 #
 # Write your code below:
-age=int(input("enter your age  :" ))
-print(f"hi your age is :{age}")
+# age=int(input("enter your age  :" ))
+# print(f"hi your age is :{age}")
  
 
 # -------------------------------------------
@@ -102,6 +102,9 @@ print("-------------------------------------------\n"
 #
 # Write your code below:
 
+# colour = input("Enter your favourite colour:")
+# colour = colour.lower()
+# print(colour)
 
 
 # Step 2:
@@ -113,6 +116,15 @@ print("-------------------------------------------\n"
 # - Otherwise → "That's a unique colour!"
 #
 # Write your code below:
+colour=input("enter your colour").lower()
+if colour=="blue":
+    print ("Cool choice!")
+elif colour=="yellow":
+    print ("Bright and happy!")
+else:
+    print("That's a unique colour!")
+
+
 
 
 
