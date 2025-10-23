@@ -116,13 +116,13 @@ print("-------------------------------------------\n"
 # - Otherwise → "That's a unique colour!"
 #
 # Write your code below:
-colour=input("enter your colour").lower()
-if colour=="blue":
-    print ("Cool choice!")
-elif colour=="yellow":
-    print ("Bright and happy!")
-else:
-    print("That's a unique colour!")
+# colour=input("enter your colour").lower()
+# if colour=="blue":
+#     print ("Cool choice!")
+# elif colour=="yellow":
+#     print ("Bright and happy!")
+# else:
+#     print("That's a unique colour!")
 
 
 
@@ -155,8 +155,8 @@ print("-------------------------------------------\n"
 # Convert it to an integer using int() and store it in a variable.
 #
 # Write your code below:
-
-
+number=int(input("please enter a number between 1 and 10"))
+print(f"the number you entered is {number}")
 
 # Step 2:
 # -------------------------------------------
@@ -168,6 +168,8 @@ print("-------------------------------------------\n"
 #
 # Write your code below:
 
+for i in range(11):
+    print(f"{number} * {i} = {number*i}")
 
 
 # Step 3:
@@ -177,7 +179,17 @@ print("-------------------------------------------\n"
 # Use a while loop to repeat the multiplication table while the user answers "yes".
 # Use .lower() to make sure input like "YES" or "Yes" works.
 #
-# Write your code below:
+# Write your code below:##
+
+number=int(input("please enter a number between 1 and 10"))
+print(f"the number you entered is {number}")
+for i in range(1,11):
+    print(f"{number} * {i} = {number*i}")
+    user=input("DO you want to try another number : yes or no").lower()
+    while user=="yes":
+        for i in range(1,11):
+            print(f"{number} * {i} = {number*i}")
+            
 
 
 
