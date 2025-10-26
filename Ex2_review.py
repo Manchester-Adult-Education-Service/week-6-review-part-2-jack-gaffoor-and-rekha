@@ -55,7 +55,11 @@ print("-------------------------------------------\n"
 # Print: "Welcome, <name>!"
 #
 # Write your code below:
-
+#==========================#####
+# name=input("what is your name?").strip()
+# print(name)
+##name=input("Enter your name :-?").strip()
+##print(name)
 
 
 # Step 2:
@@ -66,8 +70,12 @@ print("-------------------------------------------\n"
 # Print: "You are <age> years old — great to have you here!"
 #
 # Write your code below:
-
-
+##age=int(input("enter your age  :"))
+##print(f"hi your age is :{age}")
+##name=input("Enter your Name :- ").strip()
+##age=int(input("enter your age :-"))
+##print(f"your name is,{name}")
+##print(f"your age is ,{age}")
 
 # -------------------------------------------
 # SWAP COMPUTERS
@@ -95,11 +103,21 @@ print("-------------------------------------------\n"
 # Ask the user for their favourite colour.
 # The .lower() method: converts text to lowercase for easier comparisons.
 # Example:
-#   colour = "Blue".lower()
-#   print(colour)  # Output: "blue"
+#colour = "Blue".lower()
+#print(colour)  # Output: "blue"
 # Use .lower() on the input and store it in a variable called colour.
 #
 # Write your code below:
+
+colour = input("Enter your favourite colour:")
+colour = colour.lower()
+print(colour)
+if colour=="blue".lower():
+    print ("cool choice")
+elif colour=="yellow".lower():
+    print("Bright coloue")
+else:
+  print((colour,"is a unique colour you entered"))
 
 
 
@@ -112,6 +130,16 @@ print("-------------------------------------------\n"
 # - Otherwise → "That's a unique colour!"
 #
 # Write your code below:
+
+# colour=input("enter your colour").lower()
+# if colour=="blue":
+#     print ("Cool choice!")
+# elif colour=="yellow":
+#     print ("Bright and happy!")
+# else:
+#     print("That's a unique colour!")
+
+
 
 
 
@@ -142,8 +170,8 @@ print("-------------------------------------------\n"
 # Convert it to an integer using int() and store it in a variable.
 #
 # Write your code below:
-
-
+number=int(input("please enter a number between 1 and 10  :- \n"))
+print(f"The number you entered is :- {number}")
 
 # Step 2:
 # -------------------------------------------
@@ -155,6 +183,9 @@ print("-------------------------------------------\n"
 #
 # Write your code below:
 
+for i in range(11):
+    print(f"{number} * {i} = {number*i}")
+    ##break
 
 
 # Step 3:
@@ -164,7 +195,25 @@ print("-------------------------------------------\n"
 # Use a while loop to repeat the multiplication table while the user answers "yes".
 # Use .lower() to make sure input like "YES" or "Yes" works.
 #
-# Write your code below:
+# Write your code below:##
+
+number=int(input("please enter a number between 1 and 11"))
+print(f"the number you entered is {number}")
+##while user=="yes":
+        ##if user=="no":
+         ##   break
+for i in range(1,11):
+    print(f"{number} * {i} = {number*i}")
+    user=input("DO you want to try another number : yes or no").lower()
+    while user=="yes":
+        if user=="no":
+        break
+        for i in range(1,11):
+           print(f"{number} * {i} = {number*i}")
+        ##for i in range(1,11):
+            ##print(f"{number} * {i} = {number*i}")
+        ##break
+            
 
 
 
